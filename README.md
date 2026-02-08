@@ -6,11 +6,17 @@
 
 ## Usage
 
+### vid2mp3.sh
+
 1. Ensure that Docker is installed and running.
 2. Clone this project locally.
 3. Change to the project directory.
 4. Use `docker compose build --no-cache` to create the image.
 5. Run `docker compose run vid2mp3 [youtube url here]`.
+
+### wma2mp3.sh
+
+TBD: Add instructions for using the `wma2mp3.sh` script.
 
 ## To Do
 
@@ -18,6 +24,8 @@
 * Look into authenticating for member video downloads.
 
 ## Update Log
+
+**2025-02-05:** Added `wma2mp3.sh` script to convert WMA files to MP3s using ffmpeg.
 
 **2025-08-23:** Update Dockerfile to pull down latest `master` branch.
 Per: https://github.com/yt-dlp/yt-dlp/issues/13930.

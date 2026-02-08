@@ -9,3 +9,13 @@ services:
         source: ./
         target: /app
     working_dir: /app
+  wma2mp3:
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    entrypoint: /app/wma2mp3.sh
+    volumes:
+      - type: bind
+        source: ./
+        target: /app
+    working_dir: /app
