@@ -2,7 +2,7 @@ FROM linuxserver/ffmpeg:latest
 
 WORKDIR /app
 
-COPY ./vid2mp3.sh /app/vid2mp3.sh
+COPY ./*.sh /app/
 
 ENV PIP_BREAK_SYSTEM_PACKAGES=1
 
@@ -15,5 +15,3 @@ RUN apt-get update && \
     python3 -m pip install --force-reinstall "yt-dlp[default] @ https://github.com/yt-dlp/yt-dlp/archive/master.tar.gz" && \
     python3 -m pip install -U "yt-dlp[default]" && \
     chmod a+x vid2mp3.sh
-
-ENTRYPOINT ["/app/vid2mp3.sh"]

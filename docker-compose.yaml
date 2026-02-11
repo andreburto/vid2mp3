@@ -19,3 +19,17 @@ services:
         source: ./
         target: /app
     working_dir: /app
+  web:
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    entrypoint: ["python3", "/app/web.py"]
+    expose:
+      - 9000
+    ports:
+      - "9000:9000"
+    volumes:
+      - type: bind
+        source: ./
+        target: /app
+    working_dir: /app

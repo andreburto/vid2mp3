@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vid2MP3</title>
+</head>
+<body>
+    <h1>Vid2MP3</h1>
+    <form action="/" method="post" enctype="application/x-www-form-urlencoded">
+        <input type="text" name="url" placeholder="YouTube URL" id="url">
+        <input type="submit">
+    </form>
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const q = urlParams.get('q');
+        if (q) {
+            const decodedUrl = atob(q);
+            document.getElementById('url').value = decodedUrl;
+            document.querySelector('form').submit();
+        }
+    </script>
+</body>
+</html>
